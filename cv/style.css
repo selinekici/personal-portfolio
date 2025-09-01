@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+
+.cv-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+.cv-container h2 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.cv-container p {
+    text-align: center;
+    margin-top: 0;
+    color: #555;
+}
+
+
+.contact {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.contact p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+
+.information h4 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    display: inline-block;
+    padding-bottom: 3px;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #ecf6fd;
+    margin: 6px 0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+ul li:hover {
+    background: #d8eefe;
+    transform: translateX(5px);
+}
+
+
+section {
+    margin-bottom: 25px;
+}
+
+.work strong,
+.education strong,
+.projects strong {
+    display: inline-block;
+    color: #34495e;
+    margin-top: 5px;
+}
+
+.work p,
+.education p,
+.projects p {
+    margin: 5px 0 10px 0;
+    color: #555;
+}
+
+
+.work li {
+    margin-left: 20px;
+    margin-bottom: 8px;
+    list-style: circle;
+    background: none;
+    padding: 0;
+}
+
+
+.title {
+    display: block;       /* alt satıra geçirir */
+    text-align: left;     /* sola hizalanır */
+    font-weight: bold;
+    margin-top: 5px;      /* üstten boşluk */
+    margin-bottom: 2px;   /* alttan boşluk */
+    color: #2c3e50;
+
+}
+
+.information,
+.information .title  {
+    text-align: left;
+}
+
+
+
